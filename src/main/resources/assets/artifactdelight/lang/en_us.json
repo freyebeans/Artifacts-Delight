@@ -1,0 +1,32 @@
+{
+  "item.artifactdelight.endless_minced_beef": "Endless Minced Beef",
+  "item.artifactdelight.boundless_beef_patty": "Boundless Beef Patty",
+  "item.artifactdelight.infinity_sauce": "Sauce of Infinity",
+  "item.artifactdelight.golden_herb": "Golden Basil",
+  "item.artifactdelight.golden_seeds": "Golden Seeds",
+  "item.artifactdelight.chopped_gold_leaf": "Chopped Gold Leaf",
+  "item.artifactdelight.meatloaf_plate": "Plate of Meatloaf",
+  "item.artifactdelight.never_ending_pasta_with_meatballs": "Never Ending Pasta with Meatballs",
+  "item.artifactdelight.regenerating_meatloaf_plate": "Empty Regenerating Meatloaf Plate",
+
+  "block.artifactdelight.golden_herbs": "Golden Basil",
+  "block.artifactdelight.wild_golden_herbs": "Wild Golden Basil",
+  "block.artifactdelight.regenerating_meatloaf": "Regenerating Meatloaf",
+  "block.artifactdelight.meatloaf": "Meatloaf",
+  "block.artifactdelight.golden_herb_block": "Golden Basil Bundle",
+
+  "artifactdelight.tooltip.item.regenerating_meatloaf": "Gradually regenerates servings",
+  "artifactdelight.tooltip.item.regenerating_meatloaf_plate": "Gradually regenerates servings",
+
+  "artifactdelight.configuration.title": "Artifacts' Delight Configs",
+  "artifactdelight.configuration.section.artifactdelight.common.toml": "Artifacts' Delight Configs",
+  "artifactdelight.configuration.section.artifactdelight.common.toml.title": "Artifacts' Delight Configs",
+  "artifactdelight.configuration.endlessMincedBeefEnabled": "Enable Endless Minced Beef",
+  "artifactdelight.configuration.boundlessBeefPattyEnabled": "Enable Boundless Beef Patty",
+  "artifactdelight.configuration.neverEndingEnabled": "Enable Never Ending Pasta with Meatballs",
+  "artifactdelight.configuration.infinitySauceEnabled": "Enable Sauce of Infinity",
+  "artifactdelight.configuration.endlessMincedBeefCooldown": "Endless Minced Beef Cooldown",
+  "artifactdelight.configuration.boundlessBeefPattyCooldown": "Boundless Beef Patty Cooldown",
+  "artifactdelight.configuration.neverEndingCooldown": "Never Ending Pasta with Meatballs Cooldown",
+  "artifactdelight.configuration.infinitySauceCooldown": "Sauce of Infinity Cooldown"
+}

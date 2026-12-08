@@ -1,0 +1,15 @@
+{
+  "type": "artifacts:roll_loot_table",
+  "conditions": [
+    {
+      "condition": "neoforge:loot_table_id",
+      "loot_table_id": "minecraft:gameplay/sniffer_digging"
+    },
+    {
+      "chance": 0.1,
+      "condition": "minecraft:random_chance"
+    }
+  ],
+  "lootTable": "artifactdelight:inject/gameplay/sniffer_digging",
+  "replace": true
+}

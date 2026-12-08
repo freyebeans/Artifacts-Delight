@@ -1,0 +1,33 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "artifactdelight:wild_golden_herbs"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "count": 1,
+        "id": "artifactdelight:golden_seeds"
+      }
+    },
+    {
+      "chance": 0.2,
+      "item": {
+        "count": 1,
+        "id": "artifactdelight:golden_herb"
+      }
+    },
+    {
+      "chance": 0.4,
+      "item": {
+        "count": 2,
+        "id": "minecraft:white_dye"
+      }
+    }
+  ],
+  "tool": {
+    "tag": "c:tools/knife"
+  }
+}

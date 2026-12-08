@@ -1,0 +1,19 @@
+{
+  "values": {
+    "artifactdelight:chopped_gold_leaf": {
+      "chance": 0.85
+    },
+    "artifactdelight:golden_herb": {
+      "chance": 0.95
+    },
+    "artifactdelight:golden_herb_block": {
+      "chance": 1.0
+    },
+    "artifactdelight:golden_seeds": {
+      "chance": 0.5
+    },
+    "artifactdelight:wild_golden_herbs": {
+      "chance": 0.65
+    }
+  }
+}

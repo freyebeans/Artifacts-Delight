@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_golden_herb": {
+      "conditions": {
+        "items": [
+          {
+            "items": "artifactdelight:golden_herb"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "artifactdelight:golden_herb_block_from_golden_herb"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_golden_herb"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "artifactdelight:golden_herb_block_from_golden_herb"
+    ]
+  }
+}

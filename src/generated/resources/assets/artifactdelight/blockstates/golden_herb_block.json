@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "artifactdelight:block/golden_herb_block",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "artifactdelight:block/golden_herb_block"
+    },
+    "axis=z": {
+      "model": "artifactdelight:block/golden_herb_block",
+      "x": 90
+    }
+  }
+}

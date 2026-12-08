@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "farmersdelight:pasta_with_meatballs"
+    },
+    {
+      "item": "artifactdelight:infinity_sauce"
+    },
+    {
+      "item": "artifactdelight:infinity_sauce"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "artifactdelight:never_ending_pasta_with_meatballs"
+  }
+}

@@ -1,0 +1,135 @@
+{
+	"format_version": "1.21.11",
+	"credit": "Made with Blockbench",
+	"parent": "block/block",
+	"textures": {
+		"2": "farmersdelight:block/tray",
+		"4": "artifactdelight:block/meatloaf_top",
+		"5": "farmersdelight:block/tray_bottom",
+		"6": "artifactdelight:block/infinite_glow_inner",
+		"7": "artifactdelight:block/infinite_glow_linear",
+		"tray_top": "artifactdelight:block/regenerating_meatloaf_plate",
+		"particle": "artifactdelight:block/meatloaf_side",
+		"meat_side": "artifactdelight:block/meatloaf_side"
+	},
+	"elements": [
+		{
+			"from": [4, 1, 2],
+			"to": [12, 7, 14],
+			"rotation": {"angle": 0, "axis": "y", "origin": [2, 1, 11]},
+			"faces": {
+				"north": {"uv": [0, 10, 8, 16], "texture": "#meat_side"},
+				"east": {"uv": [0, 4, 12, 10], "texture": "#meat_side"},
+				"south": {"uv": [0, 10, 8, 16], "texture": "#meat_side"},
+				"west": {"uv": [0, 4, 12, 10], "texture": "#meat_side"},
+				"up": {"uv": [4, 2, 12, 14], "texture": "#4"}
+			}
+		},
+		{
+			"name": "base",
+			"from": [1, 0, 1],
+			"to": [15, 1, 15],
+			"faces": {
+				"north": {"uv": [1, 15, 15, 16], "texture": "#2"},
+				"east": {"uv": [1, 15, 15, 16], "texture": "#2"},
+				"south": {"uv": [1, 15, 15, 16], "texture": "#2"},
+				"west": {"uv": [1, 15, 15, 16], "texture": "#2"},
+				"up": {"uv": [1, 1, 15, 15], "texture": "#tray_top"},
+				"down": {"uv": [1, 1, 15, 15], "texture": "#5", "cullface": "down"}
+			}
+		},
+		{
+			"name": "north_edge",
+			"from": [2, 1, 1],
+			"to": [14, 2, 2],
+			"faces": {
+				"north": {"uv": [2, 14, 14, 15], "texture": "#2"},
+				"south": {"uv": [2, 14, 14, 15], "texture": "#2"},
+				"up": {"uv": [2, 1, 14, 2], "texture": "#tray_top"}
+			}
+		},
+		{
+			"name": "south_edge",
+			"from": [2, 1, 14],
+			"to": [14, 2, 15],
+			"faces": {
+				"north": {"uv": [2, 14, 14, 15], "texture": "#2"},
+				"south": {"uv": [2, 14, 14, 15], "texture": "#2"},
+				"up": {"uv": [2, 14, 14, 15], "texture": "#tray_top"}
+			}
+		},
+		{
+			"name": "west_edge",
+			"from": [1, 1, 1],
+			"to": [2, 2, 15],
+			"faces": {
+				"north": {"uv": [14, 14, 15, 15], "texture": "#2"},
+				"east": {"uv": [1, 14, 15, 15], "texture": "#2"},
+				"south": {"uv": [1, 14, 2, 15], "texture": "#2"},
+				"west": {"uv": [1, 14, 15, 15], "texture": "#2"},
+				"up": {"uv": [1, 0, 2, 14], "texture": "#2"}
+			}
+		},
+		{
+			"name": "east_edge",
+			"from": [14, 1, 1],
+			"to": [15, 2, 15],
+			"faces": {
+				"north": {"uv": [1, 14, 2, 15], "texture": "#2"},
+				"east": {"uv": [1, 14, 15, 15], "texture": "#2"},
+				"south": {"uv": [14, 14, 15, 15], "texture": "#2"},
+				"west": {"uv": [1, 14, 15, 15], "texture": "#2"},
+				"up": {"uv": [14, 0, 15, 14], "texture": "#2"}
+			}
+		},
+		{
+			"from": [2, 1, 3],
+			"to": [4, 3, 5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [2, 1, 3]},
+			"faces": {
+				"north": {"uv": [5, 5, 7, 7], "texture": "#meat_side"},
+				"south": {"uv": [3, 11, 5, 13], "texture": "#meat_side"},
+				"west": {"uv": [8, 5, 10, 7], "texture": "#meat_side"},
+				"up": {"uv": [5, 10, 7, 12], "texture": "#meat_side"}
+			}
+		},
+		{
+			"from": [12, 1, 10],
+			"to": [14, 3, 12],
+			"rotation": {"angle": 0, "axis": "y", "origin": [12, 1, 10]},
+			"faces": {
+				"north": {"uv": [9, 5, 11, 7], "texture": "#meat_side"},
+				"east": {"uv": [0, 12, 2, 14], "texture": "#meat_side"},
+				"south": {"uv": [5, 12, 7, 14], "texture": "#meat_side"},
+				"up": {"uv": [1, 10, 3, 12], "texture": "#meat_side"}
+			}
+		},
+		{
+			"from": [12.5, 7.5, 14.5],
+			"to": [3.5, 0.5, 1.5],
+			"shade": false,
+			"rotation": {"angle": 0, "axis": "y", "origin": [12, 7, 21]},
+			"faces": {
+				"north": {"uv": [0, 0, 8, 6], "texture": "#7"},
+				"east": {"uv": [0, 6, 12, 12], "texture": "#7"},
+				"south": {"uv": [0, 0, 8, 6], "texture": "#7"},
+				"west": {"uv": [0, 6, 12, 12], "texture": "#7"},
+				"up": {"uv": [8, 2, 16, 14], "texture": "#6"},
+				"down": {"uv": [0, 2, 8, 14], "texture": "#6"}
+			}
+		}
+	],
+	"groups": [
+		0,
+		{
+			"name": "tray",
+			"origin": [1, 0, 1],
+			"scope": 0,
+			"color": 0,
+			"children": [1, 2, 3, 4, 5]
+		},
+		6,
+		7,
+		8
+	]
+}

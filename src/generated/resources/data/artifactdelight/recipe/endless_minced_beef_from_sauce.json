@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "farmersdelight:minced_beef"
+    },
+    {
+      "item": "artifactdelight:infinity_sauce"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "artifactdelight:endless_minced_beef"
+  }
+}

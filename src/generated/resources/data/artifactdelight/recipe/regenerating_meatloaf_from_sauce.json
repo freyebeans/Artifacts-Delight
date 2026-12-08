@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "artifactdelight:meatloaf"
+    },
+    {
+      "item": "artifactdelight:infinity_sauce"
+    },
+    {
+      "item": "artifactdelight:infinity_sauce"
+    },
+    {
+      "item": "artifactdelight:infinity_sauce"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "artifactdelight:regenerating_meatloaf"
+  }
+}

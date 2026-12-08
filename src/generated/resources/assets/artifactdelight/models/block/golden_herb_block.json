@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column_horizontal",
+  "textures": {
+    "end": "artifactdelight:block/golden_herb_block_end",
+    "side": "artifactdelight:block/golden_herb_block_side"
+  }
+}

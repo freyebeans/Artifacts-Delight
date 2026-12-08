@@ -1,0 +1,25 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "artifactdelight:golden_herb"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "count": 2,
+        "id": "artifactdelight:chopped_gold_leaf"
+      }
+    },
+    {
+      "item": {
+        "count": 1,
+        "id": "artifactdelight:golden_seeds"
+      }
+    }
+  ],
+  "tool": {
+    "tag": "c:tools/knife"
+  }
+}

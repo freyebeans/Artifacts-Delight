@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_meatloaf": {
+      "conditions": {
+        "items": [
+          {
+            "count": {
+              "min": 8
+            },
+            "items": "artifactdelight:meatloaf_plate"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "artifactdelight:regular_meatloaf"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_meatloaf"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "artifactdelight:regular_meatloaf"
+    ]
+  }
+}

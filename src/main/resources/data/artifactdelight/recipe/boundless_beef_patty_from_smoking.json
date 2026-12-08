@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "cookingtime": 100,
+  "experience": 0.35,
+  "ingredient": {
+    "item": "artifactdelight:endless_minced_beef"
+  },
+  "result": {
+    "count": 1,
+    "id": "artifactdelight:boundless_beef_patty"
+  }
+}

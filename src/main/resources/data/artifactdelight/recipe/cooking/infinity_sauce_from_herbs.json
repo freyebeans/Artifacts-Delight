@@ -1,0 +1,27 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "count": 1,
+    "id": "minecraft:bowl"
+  },
+  "cookingtime": 200,
+  "experience": 0.2,
+  "ingredients": [
+    {
+      "tag": "c:drinks/milk"
+    },
+    {
+      "item": "minecraft:experience_bottle"
+    },
+    {
+      "item": "minecraft:honey_bottle"
+    },
+    {
+      "tag": "artifactdelight:gold_herbs"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "artifactdelight:infinity_sauce"
+  }
+}

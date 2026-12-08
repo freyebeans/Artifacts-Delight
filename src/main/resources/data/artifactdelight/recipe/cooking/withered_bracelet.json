@@ -1,0 +1,24 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "count": 1,
+    "id": "artifacts:onion_ring"
+  },
+  "cookingtime": 60,
+  "experience": 0.3,
+  "ingredients": [
+    {
+      "item": "minecraft:wither_skeleton_skull"
+    },
+    {
+      "item": "minecraft:wither_skeleton_skull"
+    },
+    {
+      "tag": "artifactdelight:gold_herbs"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "artifacts:withered_bracelet"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "count": 1,
+    "id": "minecraft:bowl"
+  },
+  "cookingtime": 600,
+  "experience": 0.4,
+  "ingredients": [
+    {
+      "item": "artifactdelight:endless_minced_beef"
+    },
+    {
+      "item": "artifactdelight:endless_minced_beef"
+    },
+    {
+      "item": "farmersdelight:tomato_sauce"
+    },
+    {
+      "tag": "c:eggs"
+    },
+    {
+      "type": "neoforge:compound",
+      "children": [
+        {
+          "item": "minecraft:carrot"
+        },
+        {
+          "item": "farmersdelight:onion"
+        }
+      ]
+    },
+    {
+      "item": "artifactdelight:infinity_sauce"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "id": "artifactdelight:regenerating_meatloaf"
+  }
+}

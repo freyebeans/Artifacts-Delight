@@ -1,0 +1,35 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "count": 1,
+    "id": "minecraft:golden_pickaxe"
+  },
+  "cookingtime": 60,
+  "experience": 0.1,
+  "ingredients": [
+    {
+      "tag": "c:crops/onion"
+    },
+    {
+      "type": "neoforge:compound",
+      "children": [
+        {
+          "tag": "c:crops/rice"
+        },
+        {
+          "item": "minecraft:wheat"
+        },
+        {
+          "tag": "c:flours"
+        }
+      ]
+    },
+    {
+      "tag": "artifactdelight:gold_herbs"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "artifacts:onion_ring"
+  }
+}

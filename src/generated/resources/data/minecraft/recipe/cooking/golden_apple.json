@@ -1,0 +1,30 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 140,
+  "experience": 0.6,
+  "ingredients": [
+    {
+      "item": "minecraft:apple"
+    },
+    {
+      "item": "minecraft:gold_ingot"
+    },
+    {
+      "item": "minecraft:gold_ingot"
+    },
+    {
+      "tag": "artifactdelight:gold_herbs"
+    },
+    {
+      "tag": "artifactdelight:gold_herbs"
+    },
+    {
+      "item": "minecraft:ghast_tear"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "id": "minecraft:golden_apple"
+  }
+}

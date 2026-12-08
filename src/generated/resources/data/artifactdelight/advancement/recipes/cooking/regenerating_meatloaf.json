@@ -1,11 +1,11 @@
 {
   "parent": "minecraft:recipes/root",
   "criteria": {
-    "has_beef": {
+    "has_everlasting_beef": {
       "conditions": {
         "items": [
           {
-            "items": "minecraft:beef"
+            "items": "artifacts:everlasting_beef"
           }
         ]
       },
@@ -21,7 +21,7 @@
   "requirements": [
     [
       "has_the_recipe",
-      "has_beef"
+      "has_everlasting_beef"
     ]
   ],
   "rewards": {

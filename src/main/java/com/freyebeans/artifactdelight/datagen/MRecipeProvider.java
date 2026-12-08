@@ -3,6 +3,7 @@ package com.freyebeans.artifactdelight.datagen;
 import artifacts.registry.ModItems;
 import com.freyebeans.artifactdelight.ArtifactsDelight;
 import com.freyebeans.artifactdelight.registry.MItems;
+import com.freyebeans.artifactdelight.registry.busless.MTags;
 import net.minecraft.advancements.critereon.MinMaxBounds;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -113,6 +114,28 @@ public class MRecipeProvider extends RecipeProvider implements IConditionBuilder
                 .addIngredient(MItems.INFINITY_SAUCE)
                 .setRecipeBookTab(CookingPotRecipeBookTab.MEALS)
                 .unlockedByItems("has_everlasting_beef", ModItems.EVERLASTING_BEEF.value())
+                .save(recipeOutput);
+
+        CookingPotRecipeBuilder.cookingPotRecipe(Items.GOLDEN_APPLE, 1, 140, 0.6f)
+                .addIngredient(Items.APPLE)
+                .addIngredient(Items.GOLD_INGOT)
+                .addIngredient(Items.GOLD_INGOT)
+                .addIngredient(MTags.GOLD_HERBS)
+                .addIngredient(MTags.GOLD_HERBS)
+                .addIngredient(Items.GHAST_TEAR)
+                .setRecipeBookTab(CookingPotRecipeBookTab.MEALS)
+                .unlockedByItems("has_herbs", MItems.GOLDEN_HERB.get())
+                .save(recipeOutput);
+
+        CookingPotRecipeBuilder.cookingPotRecipe(Items.ENCHANTED_GOLDEN_APPLE, 1, 200, 1.2f)
+                .addIngredient(Items.GOLDEN_APPLE)
+                .addIngredient(Items.GOLD_BLOCK)
+                .addIngredient(Items.GOLD_BLOCK)
+                .addIngredient(MItems.INFINITY_SAUCE)
+                .addIngredient(MTags.GOLD_HERBS)
+                .addIngredient(Items.GHAST_TEAR)
+                .setRecipeBookTab(CookingPotRecipeBookTab.MEALS)
+                .unlockedByItems("has_herbs", MItems.GOLDEN_HERB.get())
                 .save(recipeOutput);
 
 
